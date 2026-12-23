@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rajan7990kumarparta-bot.github.io/golden-statue-baby-game/sitemap.xml
